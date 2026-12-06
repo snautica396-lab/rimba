@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Rimba — Makmal kelestarian",
+      "hasCanvas": false,
+      "bodyTextLen": 1238,
+      "bodyTextHash": "bb6b4ba892116342570240fb2508debee91c937934c5be79f278e07234ef2c78",
+      "bodyTextPrefix": "Rimba MAKMAL LESTARI Nadi Jejak Asing Habitat Ikrar STESEN LAPAN",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Rimba — Makmal kelestarian",
+      "hasCanvas": false,
+      "bodyTextLen": 1223,
+      "bodyTextHash": "b003dc060f3d80af6749eed8e607e8c79df9f880806533f0b3f3e9cff1bf6416",
+      "bodyTextPrefix": "Rimba STESEN LAPANGAN Kelestarian yang boleh dikira. Rimba untuk",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
