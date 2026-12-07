@@ -128,32 +128,6 @@ function IkrarPage() {
         </ul>
       </section>
 
-      <section className="rounded-2xl border border-line bg-card p-5">
-        <h2 className="font-display text-3xl text-ink italic">Untuk ketua kumpulan</h2>
-        <ol className="mt-3 flex list-decimal flex-col gap-2 pl-5 text-sm text-ink">
-          <li>Terbitkan aplikasi ini dan salin pautannya.</li>
-          <li>
-            Dalam Google Sites, buat laman, sematkan pautan atau letak butang ke
-            aplikasi, kemudian tekan Publish.
-          </li>
-          <li>
-            E-mel taha@ukm.edu.my sebelum Khamis, 24 Disember 2026, 5 petang.
-            Isi nama, nombor matriks dan fakulti.
-          </li>
-        </ol>
-        <textarea
-          readOnly
-          value={SERAHAN}
-          className="mt-4 h-72 w-full resize-y rounded-xl border border-line bg-paper p-3 text-sm text-ink"
-        />
-        <button
-          type="button"
-          onClick={copySerahan}
-          className="mt-3 min-h-11 rounded-full border border-line px-4 text-sm text-ink"
-        >
-          {copied ? "Disalin" : "Salin teks e-mel"}
-        </button>
-      </section>
     </div>
   );
 }
